@@ -1,0 +1,16 @@
+.App__contIco {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    &__IcoEscalable {
+        width: 245px;
+        height: 54px;
+
+        img {
+            width: 100%;
+            height: 100%;
+        }
+    }
+}

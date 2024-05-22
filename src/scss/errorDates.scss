@@ -1,0 +1,20 @@
+.App__containerInpLogin__contInp__errorDates {
+    width: 80%;
+    margin: auto;
+
+    & span {
+        color: #f00;
+        font-size: 13px;
+        animation: AparecerError 1s forwards;
+    }
+}
+
+@keyframes AparecerError {
+    0% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}

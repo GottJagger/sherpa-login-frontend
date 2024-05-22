@@ -1,0 +1,67 @@
+.App__initialPageClient__contNav {
+    position: relative;
+    height: 60px;
+    background-color: #0099ff;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 10;
+
+    &__cont1 {
+        margin-left: 30px;
+        display: flex;
+        align-items: center;
+
+        &__contBtnBars {
+            border-radius: 100%;
+            width: 50px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 30px;
+            cursor: pointer;
+            transition: background .5s;
+
+            &:hover {
+                background-color: #3cacf7;
+            }
+
+            &__btnBars {
+                font-size: 25px;
+
+            }
+        }
+
+        img {
+            cursor: pointer;
+            width: 40%;
+        }
+
+    }
+
+    &__cont2 {
+        margin-right: 30px;
+
+        &__contBtnBars {
+            border-radius: 100%;
+            width: 50px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: background .5s;
+
+            &:hover {
+                background-color: #3cacf7;
+            }
+
+            &__btnUser {
+                font-size: 25px;
+            }
+        }
+
+    }
+}

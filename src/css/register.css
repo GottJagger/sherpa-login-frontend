@@ -1,0 +1,67 @@
+.App__Register {
+  animation: aparecer 1s forwards;
+  width: 30%;
+  text-align: center;
+  border: 1px solid #ccc;
+  padding: 30px 0;
+}
+.App__Register__TitleRegister {
+  font-size: 18px;
+  color: #737373;
+}
+.App__Register hr {
+  width: 50%;
+  margin-top: 30px !important;
+  margin-bottom: 30px !important;
+  margin: auto;
+}
+.App__Register__contInpRegister__formRegister button {
+  border: none;
+  width: 80%;
+  height: 35px;
+  border-radius: 10px;
+  color: #fff;
+  font-weight: 600;
+  margin-top: 10px;
+  background-color: #5470ff;
+  cursor: pointer;
+  transition: all 0.5s;
+}
+.App__Register__contInpRegister__formRegister button:hover {
+  background-color: rgba(84, 112, 255, 0.7803921569);
+  transition: all 0.5s;
+}
+.App__Register__spanIniciarSesion {
+  display: inline-block;
+  font-size: 12px;
+  margin-top: 10px;
+}
+.App__Register__spanIniciarSesion a {
+  text-decoration: none;
+}
+
+@keyframes aparecer {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+@media screen and (max-width: 1000px) {
+  .App__Register {
+    width: 40%;
+  }
+}
+@media screen and (max-width: 700px) {
+  .App__Register {
+    width: 60%;
+  }
+}
+@media screen and (max-width: 500px) {
+  .App__Register {
+    width: 80%;
+  }
+}
+
+/*# sourceMappingURL=register.css.map */

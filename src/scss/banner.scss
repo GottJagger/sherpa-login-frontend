@@ -1,0 +1,34 @@
+.App__banner {
+    width: 55%;
+
+    & img {
+        width: 90%;
+        animation: aparecerImg 1s forwards;
+        transition: all .5s;
+        mask-image: linear-gradient(black 80%, transparent);
+
+        &:hover {
+            transform: scale(1.02);
+        }
+    }
+}
+
+@keyframes aparecerImg {
+    0% {
+        opacity: 0;
+        position: relative;
+        left: -50px;
+    }
+
+    100% {
+        opacity: 1;
+        position: relative;
+        left: 0;
+    }
+}
+
+@media screen and (max-width:1000px) {
+    .App__banner {
+        display: none;
+    }
+}

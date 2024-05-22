@@ -1,0 +1,57 @@
+.App__initialPageClient__contNav {
+  position: relative;
+  height: 60px;
+  background-color: #0099ff;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 10;
+}
+.App__initialPageClient__contNav__cont1 {
+  margin-left: 30px;
+  display: flex;
+  align-items: center;
+}
+.App__initialPageClient__contNav__cont1__contBtnBars {
+  border-radius: 100%;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 30px;
+  cursor: pointer;
+  transition: background 0.5s;
+}
+.App__initialPageClient__contNav__cont1__contBtnBars:hover {
+  background-color: #3cacf7;
+}
+.App__initialPageClient__contNav__cont1__contBtnBars__btnBars {
+  font-size: 25px;
+}
+.App__initialPageClient__contNav__cont1 img {
+  cursor: pointer;
+  width: 40%;
+}
+.App__initialPageClient__contNav__cont2 {
+  margin-right: 30px;
+}
+.App__initialPageClient__contNav__cont2__contBtnBars {
+  border-radius: 100%;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.5s;
+}
+.App__initialPageClient__contNav__cont2__contBtnBars:hover {
+  background-color: #3cacf7;
+}
+.App__initialPageClient__contNav__cont2__contBtnBars__btnUser {
+  font-size: 25px;
+}
+
+/*# sourceMappingURL=nav.css.map */

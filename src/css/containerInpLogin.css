@@ -1,0 +1,151 @@
+.App__containerInpLogin {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  border: 1px solid #ccc;
+  animation: aparecer 1s forwards;
+  width: 30%;
+  border-radius: 5px;
+}
+.App__containerInpLogin__contImg {
+  width: 100%;
+}
+.App__containerInpLogin__contImg img {
+  margin: 50px 0 50px 0;
+  width: 60%;
+}
+.App__containerInpLogin__contInp__form {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.App__containerInpLogin__contInp__form input {
+  width: 70%;
+  height: 37px;
+  margin-top: 5px;
+  border: none;
+  border: 1px solid #ccc;
+  background-color: #fafafa;
+  font-size: 12px;
+  outline: none;
+  padding-left: 10px;
+}
+.App__containerInpLogin__contInp__form input:focus {
+  border-color: #999;
+}
+.App__containerInpLogin__contInp__form__span1 {
+  position: absolute;
+  font-size: 11px;
+  left: 65px;
+  top: 15px;
+  color: #555;
+  opacity: 0;
+  width: 70%;
+  color: #555;
+  text-align: left;
+  visibility: hidden;
+  transition: all 0.1s;
+}
+.App__containerInpLogin__contInp__form__span1__active {
+  position: absolute;
+  font-size: 11px;
+  left: 60px;
+  top: 7px;
+  opacity: 1;
+  width: 70%;
+  color: #555;
+  text-align: left;
+  visibility: visible;
+  transition: all 0.5s;
+}
+.App__containerInpLogin__contInp__form__span2 {
+  position: absolute;
+  top: 60px;
+  font-size: 12px;
+  left: 65px;
+  color: #555;
+  visibility: hidden;
+  opacity: 0;
+  transition: all 0.1s;
+}
+.App__containerInpLogin__contInp__form__span2__active {
+  position: absolute;
+  top: 52px;
+  font-size: 11px;
+  left: 60px;
+  width: 100%;
+  text-align: left;
+  color: #555;
+  visibility: visible;
+  opacity: 1;
+  transition: all 0.5s;
+}
+.App__containerInpLogin__contInp__form button {
+  height: 30px;
+  width: 72%;
+  margin-top: 15px;
+  margin-bottom: 30px;
+  background-color: #5470ff;
+  border: none;
+  color: #fff;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.5s;
+}
+.App__containerInpLogin__contInp__form button:hover {
+  background-color: rgba(84, 112, 255, 0.7803921569);
+  transition: all 0.5s;
+}
+.App__containerInpLogin__contInp a {
+  display: block;
+  color: #5470ff;
+  text-decoration: none;
+  margin-bottom: 40px;
+  margin-top: 20px;
+  font-size: 15px;
+}
+.App__containerInpLogin hr {
+  width: 70%;
+  margin: auto;
+  margin-bottom: 30px;
+  color: #ccc;
+}
+.App__containerInpLogin__divRegister {
+  margin-bottom: 40px;
+}
+.App__containerInpLogin__divRegister span {
+  font-size: 15px;
+}
+.App__containerInpLogin__divRegister span a {
+  text-decoration: none;
+  color: #5470ff;
+}
+
+@keyframes aparecer {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+@media screen and (max-width: 1000px) {
+  .App__containerInpLogin {
+    width: 40%;
+  }
+}
+@media screen and (max-width: 700px) {
+  .App__containerInpLogin {
+    width: 60%;
+  }
+}
+@media screen and (max-width: 500px) {
+  .App__containerInpLogin {
+    width: 80%;
+  }
+}
+
+/*# sourceMappingURL=containerInpLogin.css.map */

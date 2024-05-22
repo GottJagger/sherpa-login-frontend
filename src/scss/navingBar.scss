@@ -1,0 +1,38 @@
+.App__contNavingBar {
+    background-color: transparent;
+    position: absolute;
+    top: 0;
+    z-index: 50;
+    width: 100%;
+    height: 100%;
+    visibility: hidden;
+    transition: all .5s;
+
+    &__active {
+        background-color: #00000057;
+        position: absolute;
+        top: 0;
+        z-index: 50;
+        width: 100%;
+        height: 100%;
+        transition: all .5s;
+    }
+
+    &__navingBar {
+        position: relative;
+        left: -250px;
+        background-color: #0099ff;
+        width: 250px;
+        height: 100%;
+        transition: all .3s;
+
+        &__active {
+            position: relative;
+            left: 0px;
+            background-color: #0099ff;
+            width: 250px;
+            height: 100%;
+            transition: all .3s;
+        }
+    }
+}
