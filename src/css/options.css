@@ -1,0 +1,128 @@
+.App__initialPageClient__contNav__Options__active {
+  background-color: #fff;
+  position: absolute;
+  width: 210px;
+  min-height: 180px;
+  top: 60px;
+  bottom: -130px;
+  right: 10px;
+  transition: all 0.5s;
+  box-shadow: 0px 2px 20px 0px rgba(0, 0, 0, 0.75);
+  border-radius: 10px;
+  opacity: 1;
+  visibility: visible;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+}
+.App__initialPageClient__contNav__Options__active a {
+  width: 76%;
+  height: 40px;
+  text-decoration: none;
+  font-size: 15px;
+  color: #333;
+  transition: background 0.5s;
+  display: flex;
+  justify-content: left;
+  align-items: center;
+  border-radius: 10px 10px 10px 10px;
+  margin-top: -2px;
+  padding: 0 25px 0 25px;
+  cursor: pointer;
+}
+.App__initialPageClient__contNav__Options__active a:hover {
+  background-color: #eee;
+  border-radius: 10px 10px 10px 10px;
+  transition: background 0.5s;
+}
+.App__initialPageClient__contNav__Options__active svg {
+  margin-right: 10px !important;
+}
+.App__initialPageClient__contNav__Options__active hr {
+  width: 100%;
+}
+.App__initialPageClient__contNav__Options__active button {
+  color: #333;
+  position: relative;
+  margin-top: -8px;
+  border: none;
+  background-color: transparent;
+  width: 100%;
+  height: 40px;
+  font-size: 15px;
+  cursor: pointer;
+  margin-bottom: -2px;
+  border-radius: 0 0 10px 10px;
+  transition: background 0.5s;
+}
+.App__initialPageClient__contNav__Options__active button:hover {
+  background-color: #eee;
+  border-radius: 0 0 10px 10px;
+  transition: background 0.5s;
+}
+
+.App__initialPageClient__contNav__Options {
+  background-color: #fff;
+  position: absolute;
+  width: 210px;
+  min-height: 180px;
+  top: 60px;
+  bottom: -130px;
+  right: 1px;
+  transition: all 0.5s;
+  box-shadow: 0px 2px 20px 0px rgba(0, 0, 0, 0.75);
+  border-radius: 10px;
+  opacity: 0;
+  visibility: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+}
+.App__initialPageClient__contNav__Options a {
+  width: 76%;
+  height: 40px;
+  text-decoration: none;
+  font-size: 15px;
+  color: #333;
+  transition: background 0.5s;
+  display: flex;
+  justify-content: left;
+  align-items: center;
+  border-radius: 10px 10px 10px 10px;
+  margin-top: -2px;
+  padding: 0 25px 0 25px;
+}
+.App__initialPageClient__contNav__Options a:hover {
+  background-color: #eee;
+  border-radius: 10px 10px 10px 10px;
+  transition: background 0.5s;
+}
+.App__initialPageClient__contNav__Options svg {
+  margin-right: 10px !important;
+}
+.App__initialPageClient__contNav__Options hr {
+  width: 100%;
+}
+.App__initialPageClient__contNav__Options button {
+  color: #333;
+  position: relative;
+  margin-top: -8px;
+  border: none;
+  background-color: transparent;
+  width: 100%;
+  height: 40px;
+  font-size: 15px;
+  cursor: pointer;
+  margin-bottom: -2px;
+  border-radius: 0 0 10px 10px;
+  transition: background 0.5s;
+}
+.App__initialPageClient__contNav__Options button:hover {
+  background-color: #eee;
+  border-radius: 0 0 10px 10px;
+  transition: background 0.5s;
+}
+
+/*# sourceMappingURL=options.css.map */

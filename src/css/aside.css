@@ -1,0 +1,18 @@
+.App__initialPageClient__contAside {
+  position: relative;
+  height: calc(100% - 60px);
+  left: 0;
+  top: 0;
+  width: 20%;
+  background-color: #0099ff;
+  box-shadow: 3px 1px 9px 0px rgba(0, 0, 0, 0.75);
+  overflow-y: auto;
+}
+
+@media screen and (max-width: 950px) {
+  .App__initialPageClient__contAside {
+    width: 30vw;
+  }
+}
+
+/*# sourceMappingURL=aside.css.map */

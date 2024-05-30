@@ -1,22 +1,28 @@
-import { ACTIVENAVBAR, ACTIVEPREVIEWUSER } from "../types";
+import { ACTIVECONTROLUSER, ACTIVEOPTIONS, ACTIVEOPTIONSUSER } from "../types";
 
 const initalState: object = {
     options: false,
-    previewUser: false
+    optionsUser: false,
+    controlUser: false
 }
 
 export default function navingBarReducer(state = initalState, action: any) {
     switch (action.type) {
-        case ACTIVENAVBAR: {
+        case ACTIVEOPTIONS: {
             return {
                 ...state,
                 options: action.value
             }
         }
-        case ACTIVEPREVIEWUSER: {
+        case ACTIVEOPTIONSUSER: {
             return {
                 ...state,
-                previewUser: action.value
+                optionsUser: action.value
+            }
+        } case ACTIVECONTROLUSER: {
+            return {
+                ...state,
+                controlUser: action.value
             }
         }
         default:

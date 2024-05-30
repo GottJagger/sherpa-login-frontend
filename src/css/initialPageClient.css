@@ -5,6 +5,18 @@
   z-index: 10;
   animation: aparecer 1s forwards;
 }
+.App__initialPageClient .prueba {
+  padding-top: 0px;
+  position: absolute;
+  top: 60px;
+  right: 0;
+  height: calc(100% - 60px);
+  width: 100%;
+}
+.App__initialPageClient .prueba iframe {
+  width: 99%;
+  height: 98.7%;
+}
 
 @keyframes aparecer {
   0% {

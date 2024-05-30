@@ -4,7 +4,6 @@
     text-align: center;
     border: 1px solid #ccc;
     animation: aparecer 1s forwards;
-
     width: 30%;
     border-radius: 5px;
 
@@ -18,6 +17,41 @@
     }
 
     &__contInp {
+
+        &__contBtnUserOrCompany {
+            width: 73%;
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+
+            button {
+                height: 40px;
+                width: 50%;
+                cursor: pointer;
+                background-color: #fff;
+                border: none;
+                border-bottom: 2px solid #5470ff;
+                transition: background .5s;
+                font-weight: 600;
+
+                &:hover {
+                    background-color: #eee;
+                    transition: background .5s;
+                }
+            }
+
+            &__buttonActive {
+                height: 40px;
+                width: 50%;
+                cursor: pointer;
+                background-color: #5470ff !important;
+                border: none;
+                border-bottom: 2px solid #5470ff;
+                font-weight: 600;
+            }
+        }
 
         &__form {
             position: relative;
@@ -120,6 +154,11 @@
             margin-bottom: 40px;
             margin-top: 20px;
             font-size: 15px;
+            transition: color .5s;
+
+            &:Hover {
+                color: #5470ffc7;
+            }
         }
     }
 
@@ -140,6 +179,11 @@
         & span a {
             text-decoration: none;
             color: #5470ff;
+            transition: color .5s;
+
+            &:hover {
+                color: #5470ffc7;
+            }
         }
     }
 
@@ -156,19 +200,19 @@
 }
 
 @media screen and (max-width:1000px) {
-    .App__containerInpLogin{
+    .App__containerInpLogin {
         width: 40%;
     }
 }
 
 @media screen and (max-width:700px) {
-    .App__containerInpLogin{
+    .App__containerInpLogin {
         width: 60%;
     }
 }
 
 @media screen and (max-width:500px) {
-    .App__containerInpLogin{
+    .App__containerInpLogin {
         width: 80%;
     }
 }

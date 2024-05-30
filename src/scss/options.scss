@@ -1,0 +1,139 @@
+.App__initialPageClient__contNav__Options__active {
+    background-color: #fff;
+    position: absolute;
+    width: 210px;
+    min-height: 180px;
+    top: 60px;
+    bottom: -130px;
+    right: 10px;
+    transition: all .5s;
+    box-shadow: 0px 2px 20px 0px rgba(0, 0, 0, 0.75);
+    border-radius: 10px;
+    opacity: 1;
+    visibility: visible;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+
+    a {
+        width: 76%;
+        height: 40px;
+        text-decoration: none;
+        font-size: 15px;
+        color: #333;
+        transition: background .5s;
+        display: flex;
+        justify-content: left;
+        align-items: center;
+        border-radius: 10px 10px 10px 10px;
+        margin-top: -2px;
+        padding: 0 25px 0 25px;
+        cursor: pointer;
+
+        &:hover {
+            background-color: #eee;
+            border-radius: 10px 10px 10px 10px;
+            transition: background .5s;
+        }
+    }
+    svg{
+        margin-right: 10px !important;
+    }
+
+    hr {
+        width: 100%;
+
+    }
+
+    button {
+        color: #333;
+        position: relative;
+        margin-top: -8px;
+        border: none;
+        background-color: transparent;
+        width: 100%;
+        height: 40px;
+        font-size: 15px;
+        cursor: pointer;
+        margin-bottom: -2px;
+        border-radius: 0 0 10px 10px;
+        transition: background .5s;
+
+        &:hover {
+            background-color: #eee;
+            border-radius: 0 0 10px 10px;
+            transition: background .5s;
+        }
+    }
+
+}
+
+.App__initialPageClient__contNav__Options {
+    background-color: #fff;
+    position: absolute;
+    width: 210px;
+    min-height: 180px;
+    top: 60px;
+    bottom: -130px;
+    right: 1px;
+    transition: all .5s;
+    box-shadow: 0px 2px 20px 0px rgba(0, 0, 0, 0.75);
+    border-radius: 10px;
+    opacity: 0;
+    visibility: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+
+    a {
+        width: 76%;
+        height: 40px;
+        text-decoration: none;
+        font-size: 15px;
+        color: #333;
+        transition: background .5s;
+        display: flex;
+        justify-content: left;
+        align-items: center;
+        border-radius: 10px 10px 10px 10px;
+        margin-top: -2px;
+        padding: 0 25px 0 25px;
+
+        &:hover {
+            background-color: #eee;
+            border-radius: 10px 10px 10px 10px;
+            transition: background .5s;
+        }
+    }
+    svg{
+        margin-right: 10px !important;
+    }
+
+    hr {
+        width: 100%;
+
+    }
+
+    button {
+        color: #333;
+        position: relative;
+        margin-top: -8px;
+        border: none;
+        background-color: transparent;
+        width: 100%;
+        height: 40px;
+        font-size: 15px;
+        cursor: pointer;
+        margin-bottom: -2px;
+        border-radius: 0 0 10px 10px;
+        transition: background .5s;
+
+        &:hover {
+            background-color: #eee;
+            border-radius: 0 0 10px 10px;
+            transition: background .5s;
+        }
+    }
+}

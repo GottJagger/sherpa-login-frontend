@@ -1,3 +1,4 @@
+/*
 import { useDispatch, useSelector } from "react-redux";
 import { ValidateAccess } from "../actions/actionsApi";
 
@@ -18,9 +19,19 @@ export const peticion = async () => {
     });
     await respons.json().then((e) => {
         e.forEach((element: any) => {
-            if (datosInputLogin.name == element.name && datosInputLogin.pass == element.pass) {
-                dispatch(ValidateAccess(true))
+            if (datosInputLogin.role === 'user') {
+                if (datosInputLogin.role == element.role && datosInputLogin.name == element.name
+                    && datosInputLogin.pass == element.pass) {
+                    dispatch(ValidateAccess(true))
+                }
+            }
+            if (datosInputLogin.role === 'company') {
+                if (datosInputLogin.role == element.role && datosInputLogin.nit == element.nit
+                    && datosInputLogin.name == element.name && datosInputLogin.pass == element.pass) {
+                    dispatch(ValidateAccess(true))
+                }
             }
         });
     })
 }
+*/

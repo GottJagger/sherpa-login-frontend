@@ -1,48 +1,28 @@
-import React, { useEffect, useRef, useState } from 'react';
-import { useDispatch, useSelector } from 'react-redux';
-import { GetData } from '../actions/actionsApi';
-import { reset } from 'colors';
+import React, { useEffect, useState } from 'react';
+import { useSelector } from 'react-redux';
 import { NavLink, useNavigate } from 'react-router-dom';
 import ErrorDates from './ErrorDates';
+import InpLoginUsers from './InpLoginUsers';
+import InpLoginCompany from './InpLoginCompany';
 
 function InpLogin() {
-  const [eventKey, setEventKey] = useState('');
-  const [eventKey2, setEventKey2] = useState('');
-  const myRef: any = useRef();
-  const dispatch = useDispatch();
   const navigate = useNavigate();
-  const canActivate = useSelector((state: any) => state.conexionesApi.validateAccess);
-  const dateClient = useSelector((state: any) => state.conexionesApi.dataPerson);
-  const MandarClient = () => { navigate('/InitialPageClient') };
+  const canActivate = useSelector((state: any) => state.auth.isAuthenticated);
+  const [userOrCompany, setUserOrCompany] = useState('company');
 
   useEffect(() => {
     if (canActivate) {
-      MandarClient();
+      navigate('/InitialPageClient');
     }
-  }, [canActivate])
+  }, [canActivate, navigate]);
 
   return (
     <div className='App__containerInpLogin__contInp'>
-      <form className='App__containerInpLogin__contInp__form' action="" method="" ref={myRef}>
-        <input type="email" onChange={(e) => setEventKey(e.target.value)}
-          placeholder='Telefono, Usuario o Correo electronico' />
-        <span className={eventKey.length > 0 ? 'App__containerInpLogin__contInp__form__span1__active'
-          : 'App__containerInpLogin__contInp__form__span1'}
-        >Telefono, Usuario o Correo electronico</span>
-        <input type="password" onChange={(e) => setEventKey2(e.target.value)} placeholder='Contraseña' />
-        <span className={eventKey2.length > 0 ? 'App__containerInpLogin__contInp__form__span2__active'
-          : 'App__containerInpLogin__contInp__form__span2'}>Contraseña</span>
-        <button onClick={(e) => {
-          e.preventDefault();
-          dispatch(GetData({
-            name: eventKey,
-            pass: eventKey2
-          }));
-          setEventKey('');
-          setEventKey2('');
-          myRef.current.reset();
-        }}>Iniciar sesión</button>
-      </form>
+      <div className='App__containerInpLogin__contInp__contBtnUserOrCompany'>
+        <button className={userOrCompany === 'user' ? 'App__containerInpLogin__contInp__contBtnUserOrCompany__buttonActive' : ''} onClick={() => setUserOrCompany('user')}>Persona</button>
+        <button className={userOrCompany === 'company' ? 'App__containerInpLogin__contInp__contBtnUserOrCompany__buttonActive' : ''} onClick={() => setUserOrCompany('company')}>Empresa</button>
+      </div>
+      {userOrCompany === 'user' ? <InpLoginUsers /> : <InpLoginCompany />}
       <hr />
       <ErrorDates />
       <NavLink to='get-password'>¿Olvidado tu contraseña?</NavLink>

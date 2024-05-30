@@ -1,11 +1,13 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import '../css/errorDates.css';
 import { useSelector } from 'react-redux';
 
 
 function ErrorDates({ }) {
-  const dataClient = useSelector((state: any) => state.conexionesApi.dataPerson);
+  const dataClient = useSelector((state: any) => state.auth);
   const canActivate = useSelector((state: any) => state.conexionesApi.validateAccess);
+
+
   return (
     <>
       {

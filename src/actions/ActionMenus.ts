@@ -1,4 +1,5 @@
-import { ACTIVENAVBAR, ACTIVEPREVIEWUSER } from "../types";
+import { ACTIVECONTROLUSER, ACTIVEOPTIONS, ACTIVEOPTIONSUSER } from "../types";
 
-export const ActiveNavBar = (value: boolean) => ({ type: ACTIVENAVBAR, value: value });
-export const ActivePreviewUser = (value: boolean) => ({ type: ACTIVEPREVIEWUSER, value: value })
+export const ActiveOptions = (value: boolean) => ({ type: ACTIVEOPTIONS, value: value });
+export const ActiveOptionsUser = (value: boolean) => ({ type: ACTIVEOPTIONSUSER, value: value });
+export const ActiveControlUser = (value: boolean) => ({ type: ACTIVECONTROLUSER, value: value });

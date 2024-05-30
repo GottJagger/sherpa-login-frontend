@@ -4,6 +4,20 @@
     height: 100%;
     z-index: 10;
     animation: aparecer 1s forwards;
+
+    .prueba {
+        padding-top: 0px;
+        position: absolute;
+        top:60px;
+        right: 0;
+        height: calc(100% - 60px);
+        width: 100%;
+
+        iframe{
+            width: 99%;
+            height: 98.7%;
+        }
+    }
 }
 
 @keyframes aparecer {

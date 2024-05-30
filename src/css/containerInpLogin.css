@@ -14,6 +14,37 @@
   margin: 50px 0 50px 0;
   width: 60%;
 }
+.App__containerInpLogin__contInp__contBtnUserOrCompany {
+  width: 73%;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+.App__containerInpLogin__contInp__contBtnUserOrCompany button {
+  height: 40px;
+  width: 50%;
+  cursor: pointer;
+  background-color: #fff;
+  border: none;
+  border-bottom: 2px solid #5470ff;
+  transition: background 0.5s;
+  font-weight: 600;
+}
+.App__containerInpLogin__contInp__contBtnUserOrCompany button:hover {
+  background-color: #eee;
+  transition: background 0.5s;
+}
+.App__containerInpLogin__contInp__contBtnUserOrCompany__buttonActive {
+  height: 40px;
+  width: 50%;
+  cursor: pointer;
+  background-color: #5470ff !important;
+  border: none;
+  border-bottom: 2px solid #5470ff;
+  font-weight: 600;
+}
 .App__containerInpLogin__contInp__form {
   position: relative;
   display: flex;
@@ -106,6 +137,10 @@
   margin-bottom: 40px;
   margin-top: 20px;
   font-size: 15px;
+  transition: color 0.5s;
+}
+.App__containerInpLogin__contInp a:Hover {
+  color: rgba(84, 112, 255, 0.7803921569);
 }
 .App__containerInpLogin hr {
   width: 70%;
@@ -122,6 +157,10 @@
 .App__containerInpLogin__divRegister span a {
   text-decoration: none;
   color: #5470ff;
+  transition: color 0.5s;
+}
+.App__containerInpLogin__divRegister span a:hover {
+  color: rgba(84, 112, 255, 0.7803921569);
 }
 
 @keyframes aparecer {

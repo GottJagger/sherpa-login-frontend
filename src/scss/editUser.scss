@@ -1,0 +1,136 @@
+.App__initialPageClient__contOptionsUser__content__editUser {
+
+
+    &__title {
+        margin-bottom: 20px;
+        font-size: 25px;
+        font-weight: 100;
+    }
+
+    &__contForm {
+        padding-left: 20px;
+        margin-bottom: 50px;
+        display: flex;
+        flex-wrap: wrap;
+
+        &__contInp {
+            display: flex;
+            flex-direction: column;
+            width: 50%;
+            
+            input {
+                width: 90%;
+                outline: none;
+                border-radius: 8px;
+                transition: border .5s;
+                
+                &:focus {
+                    border: 1px solid #000;
+                }
+            }
+            
+            label {
+                margin-top: 10px;
+                color: #666;
+                margin-bottom: 5px;
+            }
+        }
+
+        &__title {
+            margin-top: 40px;
+            font-size: 25px;
+            font-weight: 100;
+            width: 100%;
+            margin-bottom: 30px;
+        }
+
+        &__contBtnCheck {
+            display: flex;
+            width: 100%;
+            margin-bottom: 20px;
+            align-items: center;
+
+            &__title {
+                display: inline-block;
+                margin-right: 15px;
+                font-weight: 100;
+            }
+
+            &__lblSwitch {
+                background-color: #ccc;
+                position: relative;
+                width: 55px;
+                height: 30px;
+                display: inline-block;
+                border-radius: 20px;
+                cursor: pointer;
+
+                &__circle {
+                    position: absolute;
+                    background-color: #fff;
+                    width: 27px;
+                    height: 27px;
+                    border-radius: 100px;
+                    top: 1px;
+                    left: 4px;
+                    transition: all .5s;
+
+                    &__active {
+                        left: 10px;
+                        position: absolute;
+                        background-color: #fff;
+                        width: 27px;
+                        height: 27px;
+                        border-radius: 100px;
+                        top: 1px;
+                        left: 25px;
+                        transition: all .5s;
+                    }
+                }
+
+                &__active {
+                    background-color: #24ee57;
+                    position: relative;
+                    width: 55px;
+                    height: 30px;
+                    display: inline-block;
+                    border-radius: 20px;
+                    cursor: pointer;
+                }
+            }
+        }
+
+        &__contBtn {
+            position: absolute;
+            bottom:30px;
+            
+            // margin-top: 70px;
+
+
+            button:first-child {
+                height: 45px;
+                padding: 0 15px 0 15px;
+                margin-right: 10px;
+                border-radius: 10px;
+                border: none;
+                background: #f70303cc;
+                font-size: 14px;
+                color: #fff;
+                cursor: pointer;
+            }
+
+            button {
+                height: 45px;
+                padding: 0 15px 0 15px;
+                margin-right: 10px;
+                border-radius: 10px;
+                border: none;
+                background-color: #24ee57;
+                font-size: 14px;
+                color: #fff;
+                cursor: pointer;
+            }
+        }
+    }
+
+}
