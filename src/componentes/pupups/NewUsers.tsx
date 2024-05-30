@@ -1,5 +1,7 @@
 import React from 'react';
 import '../../css/newUsers.css';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { faXmark } from '@fortawesome/free-solid-svg-icons';
 
 function NewUsers({ active, desactivated }: any) {
   return (
@@ -9,7 +11,25 @@ function NewUsers({ active, desactivated }: any) {
         target.className == 'App__initialPageClient__contOptionsUser__content__showUser__newUsers__active' ? desactivated() : null
       }}>
       <div className='App__initialPageClient__contOptionsUser__content__showUser__newUsers__contInpNewUser'>
-
+        <button className='App__initialPageClient__contOptionsUser__content__showUser__newUsers__contInpNewUser__btnClose' onClick={() => desactivated()}>
+          <FontAwesomeIcon icon={faXmark} />
+        </button>
+        <h1 className='App__initialPageClient__contOptionsUser__content__showUser__newUsers__contInpNewUser__title'>Añadir usuario</h1>
+        <form action="App__initialPageClient__contOptionsUser__content__showUser__newUsers__contInpNewUser__contform">  
+        <div className='App__initialPageClient__contOptionsUser__content__showUser__newUsers__contInpNewUser__contform__contInp'>
+            <label htmlFor="name">Nombres</label>
+            <input type="text" id='name' />
+          </div>
+          <div className='App__initialPageClient__contOptionsUser__content__showUser__newUsers__contInpNewUser__contform__contInp'>
+            <label htmlFor="email">Email</label>
+            <input type="text" id='email' />
+          </div>
+          <div className='App__initialPageClient__contOptionsUser__content__showUser__newUsers__contInpNewUser__contform__contInp'>
+            <label htmlFor="password">Contraseña</label>
+            <input type="text" id='password' />
+          </div>
+          <button className='App__initialPageClient__contOptionsUser__content__showUser__newUsers__contInpNewUser__contform__btnsubmit'>Continuar</button>
+        </form>
       </div>
     </div>
   );
