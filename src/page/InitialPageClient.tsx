@@ -25,7 +25,7 @@ function InitialPageClient() {
     <div className='App__initialPageClient'>
       <Nav />
       <div className='prueba'>
-      <iframe
+        <iframe
           src="https://lookerstudio.google.com/embed/reporting/25345b1c-7c6e-44dc-86b0-ec2a6c34feba/page/p_enx66ninfd"
           title="Looker Studio Dashboard"
           width="100%"
@@ -36,7 +36,7 @@ function InitialPageClient() {
       </div>
       <ContLoader />
       {showWelcomeAlert && <WelcomeAlert user={user} onClose={handleCloseWelcomeAlert} />} {/* Renderiza WelcomeAlert si showWelcomeAlert es true */}
-    </div>    
+    </div>
   );
 }
 
