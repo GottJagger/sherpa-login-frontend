@@ -9,11 +9,16 @@
   display: flex;
   justify-content: center;
   align-items: center;
+  z-index: 30;
 }
 
 .welcome-alert {
   position: relative;
   background-color: #fff;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
   /* Eliminar el borde redondeado */
   /* border-radius: 8px; */
   padding: 20px;

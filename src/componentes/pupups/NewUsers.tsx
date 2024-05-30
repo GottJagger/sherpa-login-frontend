@@ -15,18 +15,18 @@ function NewUsers({ active, desactivated }: any) {
           <FontAwesomeIcon icon={faXmark} />
         </button>
         <h1 className='App__initialPageClient__contOptionsUser__content__showUser__newUsers__contInpNewUser__title'>Añadir usuario</h1>
-        <form action="App__initialPageClient__contOptionsUser__content__showUser__newUsers__contInpNewUser__contform">  
-        <div className='App__initialPageClient__contOptionsUser__content__showUser__newUsers__contInpNewUser__contform__contInp'>
+        <form action="App__initialPageClient__contOptionsUser__content__showUser__newUsers__contInpNewUser__contform">
+          <div className='App__initialPageClient__contOptionsUser__content__showUser__newUsers__contInpNewUser__contform__contInp'>
             <label htmlFor="name">Nombres</label>
-            <input type="text" id='name' />
+            <input type="text" id='name' required />
           </div>
           <div className='App__initialPageClient__contOptionsUser__content__showUser__newUsers__contInpNewUser__contform__contInp'>
             <label htmlFor="email">Email</label>
-            <input type="text" id='email' />
+            <input type="text" id='email' required />
           </div>
           <div className='App__initialPageClient__contOptionsUser__content__showUser__newUsers__contInpNewUser__contform__contInp'>
             <label htmlFor="password">Contraseña</label>
-            <input type="text" id='password' />
+            <input type="text" id='password' required />
           </div>
           <button className='App__initialPageClient__contOptionsUser__content__showUser__newUsers__contInpNewUser__contform__btnsubmit'>Continuar</button>
         </form>

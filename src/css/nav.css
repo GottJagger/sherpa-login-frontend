@@ -1,13 +1,13 @@
 .App__initialPageClient__contNav {
   position: relative;
   height: 60px;
-  background-color: #0A1019;
+  background-color: #5470ff;
   width: 100%;
   display: flex;
   align-items: center;
   justify-content: space-between;
   z-index: 10;
-  box-shadow: 0px 6px 9px -4px rgba(0, 0, 0, 0.75);
+  box-shadow: 0px 6px 9px -4px rgba(109, 108, 108, 0.75);
 }
 .App__initialPageClient__contNav__cont1 {
   margin-left: 30px;
@@ -49,7 +49,7 @@
   transition: background 0.5s;
 }
 .App__initialPageClient__contNav__cont2__contBtnBars:hover {
-  background-color: #223552;
+  background-color: #6a82fa;
 }
 .App__initialPageClient__contNav__cont2__contBtnBars__btnOptions {
   font-size: 25px;

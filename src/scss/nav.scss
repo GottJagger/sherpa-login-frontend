@@ -1,13 +1,13 @@
 .App__initialPageClient__contNav {
     position: relative;
     height: 60px;
-    background-color: #0A1019;
+    background-color: #5470ff;
     width: 100%;
     display: flex;
     align-items: center;
     justify-content: space-between;
     z-index: 10;
-    box-shadow: 0px 6px 9px -4px rgba(0,0,0,0.75);
+    box-shadow: 0px 6px 9px -4px rgba(109, 108, 108, 0.75);
 
 
     &__cont1 {
@@ -57,7 +57,7 @@
             transition: background .5s;
 
             &:hover {
-                background-color: #223552;
+                background-color: #6a82fa;
             }
 
             &__btnOptions {
