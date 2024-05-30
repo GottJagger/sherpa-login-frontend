@@ -1,11 +1,11 @@
-import React, { useEffect } from 'react';
 import '../../css/options.css';
 import { useDispatch, useSelector } from 'react-redux';
-import { GetData, ValidateAccess } from '../../actions/actionsApi';
 import { ActiveControlUser, ActiveOptions, ActiveOptionsUser } from '../../actions/ActionMenus';
 import { NavLink } from 'react-router-dom';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faArrowRightToBracket, faGear, faMoneyBill, faShield } from '@fortawesome/free-solid-svg-icons';
+import { auth, signOut } from '../../firebase';
+import { logout } from '../../actions/authActions';
 
 function PreviewUser({ }) {
   const options = useSelector((state: any) => state.menus.options);
@@ -29,9 +29,12 @@ function PreviewUser({ }) {
         <FontAwesomeIcon icon={faMoneyBill} /> Plan de facturación</NavLink> */}
       <hr />
       <button onClick={() => {
-        dispatch(GetData({}));
-        dispatch(ValidateAccess(false));
-        dispatch(ActiveOptions(false));
+        signOut(auth).then(() => {
+          console.log('session cerrada');
+        }).catch(() => {
+          console.log('Error');
+        });
+        dispatch(logout());
       }}><FontAwesomeIcon icon={faArrowRightToBracket} /> Cerrar Sesión</button>
     </div>
   );
