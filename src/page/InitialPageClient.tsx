@@ -7,8 +7,6 @@ import WelcomeAlert from '../componentes/WelcomeAlert'; // Importa el componente
 
 function InitialPageClient() {
   const user = useSelector((state: any) => state.auth.user);
-  const [dateUser, setDateUser] = useState(Object);
-
   const [showWelcomeAlert, setShowWelcomeAlert] = useState(false);
 
   const handleCloseWelcomeAlert = () => {
@@ -35,7 +33,7 @@ function InitialPageClient() {
         ></iframe>
       </div>
       <ContLoader />
-      {showWelcomeAlert && <WelcomeAlert active={showWelcomeAlert} user={user} onClose={handleCloseWelcomeAlert} />} {/* Renderiza WelcomeAlert si showWelcomeAlert es true */}
+      {showWelcomeAlert && <WelcomeAlert active={showWelcomeAlert} onClose={handleCloseWelcomeAlert} />} {/* Renderiza WelcomeAlert si showWelcomeAlert es true */}
     </div>
   );
 }

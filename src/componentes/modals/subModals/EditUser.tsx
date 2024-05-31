@@ -1,18 +1,10 @@
 import React, { useState } from 'react';
 import '../../../css/editUser.css';
-import { onAuthStateChanged } from "firebase/auth";
-import { auth, db, doc, getDoc } from '../../../firebase';
-
+import { useSelector } from 'react-redux';
 
 function EditUser({ }) {
   const [activeButtonResumen, setActiveButtonResumen] = useState(false);
-  const [user, setUser] = useState(Object);
-
-  
-  // onAuthStateChanged(auth, (user: any) => {
-  //   getDoc(doc(db, "company", user.uid)).then((e: any) => {
-  //   })
-  // })
+  const user = useSelector((state: any) => state.conexionesApi.dataPerson);
 
   return (
     <div className='App__initialPageClient__contOptionsUser__content__editUser'>
@@ -20,7 +12,7 @@ function EditUser({ }) {
       <form action="" className='App__initialPageClient__contOptionsUser__content__editUser__contForm'>
         <div className='App__initialPageClient__contOptionsUser__content__editUser__contForm__contInp'>
           <label htmlFor="name">Nombres</label>
-          <input type="text" id='name' defaultValue={user.fullName}/>
+          <input type="text" id='name' defaultValue={user.fullName} />
         </div>
         <div className='App__initialPageClient__contOptionsUser__content__editUser__contForm__contInp'>
           <label htmlFor="email">Correo</label>

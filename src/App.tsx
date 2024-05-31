@@ -10,20 +10,26 @@ import InitialPageClient from './page/InitialPageClient';
 import ProtectiveRoute from './componentes/utils/ProtectiveRoute';
 import GetPassword from './componentes/GetPassword';
 import { onAuthStateChanged } from "firebase/auth";
-import { auth, db, doc } from './firebase';
+import { auth, db, doc, getDoc } from './firebase';
 import { loginSuccess, logout } from './actions/authActions';
 import PlanYFacturas from './componentes/modals/subModals/PlanYFacturas';
 import AccessUser from './componentes/modals/subModals/AccessUser';
 import EditUser from './componentes/modals/subModals/EditUser';
 import ShowUsers from './componentes/modals/subModals/ShowUsers';
 import RolesAndPermises from './componentes/modals/subModals/RolesAndPermises';
+import { GetData } from './actions/actionsApi';
 
 function App() {
   const dispatch = useDispatch();
   const canActivate = useSelector((state: any) => state.auth.isAuthenticated);
 
   useEffect(() => {
-    onAuthStateChanged(auth, (user:any) => {
+    onAuthStateChanged(auth, (user: any) => {
+      onAuthStateChanged(auth, (dateUser: any) => {
+        getDoc(doc(db, "company", dateUser.uid)).then((e: any) => {
+          dispatch(GetData(e.data()));
+        })
+      })
       if (user) {
         dispatch(loginSuccess({ uid: user.uid, email: user.email }));
       } else {
@@ -46,8 +52,8 @@ function App() {
               <Route path='editUser' element={<EditUser />} />
               <Route path='accessUser' element={<AccessUser />} />
               <Route path='planYfacturas' element={<PlanYFacturas />} />
-              <Route path='showUsers' element={<ShowUsers/>}/>
-              <Route path='rolesAndPermises' element={<RolesAndPermises/>}/>
+              <Route path='showUsers' element={<ShowUsers />} />
+              <Route path='rolesAndPermises' element={<RolesAndPermises />} />
             </Route>
           </Route>
         </Routes>
