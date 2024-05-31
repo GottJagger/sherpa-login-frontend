@@ -24,16 +24,16 @@ function OptionsUser({ }) {
           (isActive ? 'App__initialPageClient__contOptionsUser__content__navingBar__linkActive'
             : 'App__initialPageClient__contOptionsUser__content__navingBar__linkNoActive')}
             to='editUser'>Cuenta</NavLink>
-          {/* <NavLink className={({ isActive }) =>
+          <NavLink className={({ isActive }) =>
           (isActive ? 'App__initialPageClient__contOptionsUser__content__navingBar__linkActive'
             : 'App__initialPageClient__contOptionsUser__content__navingBar__linkNoActive')}
             to='accessUser'>Acceso</NavLink>
           <NavLink className={({ isActive }) =>
           (isActive ? 'App__initialPageClient__contOptionsUser__content__navingBar__linkActive'
             : 'App__initialPageClient__contOptionsUser__content__navingBar__linkNoActive')}
-            to='planYfacturas'>Plan y facturación</NavLink> */}
+            to='planYfacturas'>Plan y facturación</NavLink>
         </div>
-        
+
         <Outlet />
       </div>
     </div>

@@ -22,11 +22,11 @@ function PreviewUser({ }) {
         dispatch(ActiveOptions(false));
         dispatch(ActiveControlUser(true));
       }}><FontAwesomeIcon icon={faShield} /> Gestion de usuarios</NavLink>
-      {/* <NavLink to='planYfacturas' onClick={() => {
+      <NavLink to='planYfacturas' onClick={() => {
         dispatch(ActiveOptions(false));
         dispatch(ActiveOptionsUser(true));
       }}>
-        <FontAwesomeIcon icon={faMoneyBill} /> Plan de facturación</NavLink> */}
+        <FontAwesomeIcon icon={faMoneyBill} /> Plan de facturación</NavLink>
       <hr />
       <button onClick={() => {
         signOut(auth).then(() => {

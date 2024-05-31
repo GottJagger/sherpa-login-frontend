@@ -19,12 +19,12 @@ function PreviewUser() {
       <NavLink to="#"><FontAwesomeIcon icon={faShield} /> Gestion de usuarios</NavLink>
       <hr />
       <button onClick={() => {
+        dispatch(logout());
         signOut(auth).then(()=>{
           console.log('session cerrada');
         }).catch(()=>{
           console.log('Error');
         });
-        dispatch(logout());
       }}><FontAwesomeIcon icon={faArrowRightToBracket} /> Cerrar Sesión</button>
     </div>
   );

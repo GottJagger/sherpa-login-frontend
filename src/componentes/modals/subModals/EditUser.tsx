@@ -8,11 +8,11 @@ function EditUser({ }) {
   const [activeButtonResumen, setActiveButtonResumen] = useState(false);
   const [user, setUser] = useState(Object);
 
-  onAuthStateChanged(auth, (user: any) => {
-    getDoc(doc(db, "company", user.uid)).then((e: any) => {
-      setUser(e.data());
-    })
-  })
+  
+  // onAuthStateChanged(auth, (user: any) => {
+  //   getDoc(doc(db, "company", user.uid)).then((e: any) => {
+  //   })
+  // })
 
   return (
     <div className='App__initialPageClient__contOptionsUser__content__editUser'>

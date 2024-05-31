@@ -21,7 +21,7 @@ const WelcomeAlert: React.FC<Props> = ({ user, onClose, active }) => {
     }}>
       <div className="welcome-alert">
         <button className="close-btn" onClick={onClose}><FontAwesomeIcon icon={faXmark} /></button> {/* Botón de cerrar */}
-        <p className="welcome-message">¡Bienvenido, {user.fullName}!</p>
+        <p className="welcome-message">¡Bienvenido, {user.email}!</p>
       </div>
     </div>
   );

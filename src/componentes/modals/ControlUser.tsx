@@ -24,10 +24,10 @@ function ControlUser({ }) {
           (isActive ? 'App__initialPageClient__controlUser__content__navingBar__linkActive'
             : 'App__initialPageClient__controlUser__content__navingBar__linkNoActive')}
             to='showUsers'>Usuarios</NavLink>
-          {/* <NavLink className={({ isActive }) =>
+          <NavLink className={({ isActive }) =>
           (isActive ? 'App__initialPageClient__controlUser__content__navingBar__linkActive'
             : 'App__initialPageClient__controlUser__content__navingBar__linkNoActive')}
-            to='rolesAndPermises'>Roles y permisos</NavLink> */}
+            to='rolesAndPermises'>Roles y permisos</NavLink> 
         </div>
         <Outlet/>
       </div>

@@ -1,22 +1,14 @@
-// src/page/InitialPageClient.tsx
 import React, { useEffect, useState } from 'react';
 import { useSelector } from 'react-redux';
 import "../css/initialPageClient.css"
 import Nav from '../componentes/Nav';
 import ContLoader from '../componentes/ContLoader';
-import { onAuthStateChanged } from "firebase/auth";
 import WelcomeAlert from '../componentes/WelcomeAlert'; // Importa el componente de la alerta
-import { auth, db, doc, getDoc } from '../firebase';
 
 function InitialPageClient() {
   const user = useSelector((state: any) => state.auth.user);
   const [dateUser, setDateUser] = useState(Object);
 
-  onAuthStateChanged(auth, (dateUser: any) => {
-    getDoc(doc(db, "company", dateUser.uid)).then((e: any) => {
-      setDateUser(e.data());
-    })
-  })
   const [showWelcomeAlert, setShowWelcomeAlert] = useState(false);
 
   const handleCloseWelcomeAlert = () => {
@@ -43,7 +35,7 @@ function InitialPageClient() {
         ></iframe>
       </div>
       <ContLoader />
-      {showWelcomeAlert && <WelcomeAlert active={showWelcomeAlert} user={dateUser} onClose={handleCloseWelcomeAlert} />} {/* Renderiza WelcomeAlert si showWelcomeAlert es true */}
+      {showWelcomeAlert && <WelcomeAlert active={showWelcomeAlert} user={user} onClose={handleCloseWelcomeAlert} />} {/* Renderiza WelcomeAlert si showWelcomeAlert es true */}
     </div>
   );
 }
