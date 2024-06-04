@@ -34,7 +34,7 @@ function EditUser({ }) {
           <label htmlFor="direccion">Dirección de la empresa</label>
           <input type="text" id='direccion' defaultValue={user.direccion} />
         </div>
-        {/* <h1 className='App__initialPageClient__contOptionsUser__content__editUser__contForm__title'>Resumen Mensual</h1>
+        <span className='App__initialPageClient__contOptionsUser__content__editUser__contForm__contTitleResumen'>Resumen Mensual</span>
         <div className='App__initialPageClient__contOptionsUser__content__editUser__contForm__contBtnCheck' onClick={() => setActiveButtonResumen(!activeButtonResumen)}>
           <h3 className='App__initialPageClient__contOptionsUser__content__editUser__contForm__contBtnCheck__title'>Recibir el resumen mensual:</h3>
           <label className={activeButtonResumen ? 'App__initialPageClient__contOptionsUser__content__editUser__contForm__contBtnCheck__lblSwitch__active' :
@@ -46,7 +46,7 @@ function EditUser({ }) {
         <div className='App__initialPageClient__contOptionsUser__content__editUser__contForm__contInp'>
           <label htmlFor="email">E-mail personalizado para el resumen mensual</label>
           <input type='email' placeholder='Email' id='email' />
-        </div> */}
+        </div>
         <div className='App__initialPageClient__contOptionsUser__content__editUser__contForm__contBtn'>
           <button className='App__initialPageClient__contOptionsUser__content__editUser__contForm__contBtn__btnRemoveAccount'>Eliminar cuenta</button>
           <button className='App__initialPageClient__contOptionsUser__content__editUser__contForm__contBtn__btnSubmit'>Guardar cambios</button>

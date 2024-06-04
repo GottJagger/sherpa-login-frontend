@@ -43,11 +43,15 @@
             width: 100%;
             margin-bottom: 30px;
         }
+        &__contTitleResumen{
+            width: 70%;
+            margin: 20px 0 10px 0;
+        }
 
         &__contBtnCheck {
+            height:40px ;
             display: flex;
             width: 100%;
-            margin-bottom: 20px;
             align-items: center;
 
             &__title {
@@ -55,6 +59,7 @@
                 margin-right: 15px;
                 font-weight: 100;
             }
+            
 
             &__lblSwitch {
                 background-color: #ccc;
@@ -103,6 +108,7 @@
         &__contBtn {
             position: absolute;
             bottom:30px;
+            right: 100px;
             
             // margin-top: 70px;
 

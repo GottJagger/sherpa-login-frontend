@@ -35,10 +35,14 @@
   width: 100%;
   margin-bottom: 30px;
 }
+.App__initialPageClient__contOptionsUser__content__editUser__contForm__contTitleResumen {
+  width: 70%;
+  margin: 20px 0 10px 0;
+}
 .App__initialPageClient__contOptionsUser__content__editUser__contForm__contBtnCheck {
+  height: 40px;
   display: flex;
   width: 100%;
-  margin-bottom: 20px;
   align-items: center;
 }
 .App__initialPageClient__contOptionsUser__content__editUser__contForm__contBtnCheck__title {
@@ -88,6 +92,7 @@
 .App__initialPageClient__contOptionsUser__content__editUser__contForm__contBtn {
   position: absolute;
   bottom: 30px;
+  right: 100px;
 }
 .App__initialPageClient__contOptionsUser__content__editUser__contForm__contBtn button:first-child {
   height: 45px;
