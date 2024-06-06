@@ -19,6 +19,7 @@ function InpLoginCompany() {
       // dispatch(GetData({ email, password, nit }));
       dispatch(ActiveOptions(false))
     } catch (error: any) {
+      console.log(error.message)
       alert(`Error iniciando sesión: ${error.message}`);
     }
   };
