@@ -25,3 +25,5 @@ Este es el proyecto frontend para Sherp, una aplicación que utiliza Firebase pa
    ```bash
    git clone https://github.com/{tu_usuario}/sherp-frontend.git
    cd sherp-frontend
+
+Asegúrate de ajustar los detalles específicos, como la URL del repositorio, según sea necesario. Este `README.md` proporciona una visión general del proyecto, instrucciones de configuración, uso y otros detalles importantes.
