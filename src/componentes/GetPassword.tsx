@@ -2,13 +2,12 @@ import React from 'react';
 import '../css/getPassword.css';
 import HtmlInput from './HtmlInput';
 import { NavLink } from 'react-router-dom';
+import IconEscalable from './IconEscalable';
 
 function GetPassword({ }) {
   return (
     <div className='App__GetPassword'>
-      <div className='App__GetPassword__contImg'>
-        <img src="https://www.escalabledigital.co/wp-content/uploads/2023/03/logo-escalable-main.png" alt="Scalable" />
-      </div>
+      <IconEscalable/>
       <h4 className='App__GetPassword__title'>
         ¿Tienes problemas para iniciar sesión?
       </h4>

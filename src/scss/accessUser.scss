@@ -1,0 +1,94 @@
+.App__initialPageClient__contOptionsUser__content__accessUser {
+    animation: aparecer 1s forwards;
+
+    &__title {
+        margin-bottom: 20px;
+        font-size: 25px;
+        font-weight: 100;
+    }
+
+    &__subTitle {
+        font-size: 18px;
+        font-weight: 100;
+        color: #666;
+    }
+
+    &__contForm {
+        padding-left: 20px;
+        margin-bottom: 50px;
+        display: flex;
+        flex-wrap: wrap;
+
+        &__contInp {
+            display: flex;
+            flex-direction: column;
+            width: 50%;
+
+            input {
+                width: 90%;
+                outline: none;
+                border-radius: 8px;
+                transition: border .5s;
+
+                &:focus {
+                    border: 1px solid #000;
+                }
+            }
+
+            label {
+                margin-top: 10px;
+                color: #666;
+                margin-bottom: 5px;
+            }
+        }
+
+        &__submit {
+            height: 45px;
+            padding: 0 15px 0 15px;
+            border-radius: 10px;
+            border: none;
+            background-color: #ccc;
+            font-size: 14px;
+            color: #fff;
+            margin-top: 50px;
+            transition: all .5s;
+
+            &__active {
+                height: 45px;
+                padding: 0 15px 0 15px;
+                border-radius: 10px;
+                border: none;
+                background-color: #24ee57;
+                font-size: 14px;
+                color: #fff;
+                cursor: pointer;
+                margin-top: 50px;
+                transition: all .5s;
+            }
+        }
+    }
+
+    &__ActiveThoSteps {
+        margin-left: 20px;
+        height: 45px;
+        padding: 0 47px 0 47px;
+        border-radius: 10px;
+        border: none;
+        background-color: #333;
+        font-size: 14px;
+        color: #fff;
+        margin-top: 20px;
+        cursor: pointer;
+    }
+}
+
+
+@keyframes aparecer {
+    0% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}

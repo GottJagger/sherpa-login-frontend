@@ -1,9 +1,13 @@
+.App__initialPageClient__contOptionsUser__content__showUser {
+  animation: aparecer 1s forwards;
+}
 .App__initialPageClient__contOptionsUser__content__showUser__title {
   margin-bottom: 20px;
   font-size: 25px;
   font-weight: 100;
 }
 .App__initialPageClient__contOptionsUser__content__showUser__contForm {
+  padding-left: 20px;
   width: 100%;
   display: flex;
   justify-content: space-between;
@@ -45,6 +49,15 @@
 .App__initialPageClient__contOptionsUser__content__showUser__contForm button:hover {
   background-color: rgba(51, 51, 51, 0.862745098);
   border: none;
+}
+
+@keyframes aparecer {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
 }
 
 /*# sourceMappingURL=showUsers.css.map */

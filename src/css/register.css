@@ -12,8 +12,8 @@
 }
 .App__Register hr {
   width: 50%;
-  margin-top: 30px !important;
-  margin-bottom: 30px !important;
+  margin-top: 10px !important;
+  margin-bottom: 10px !important;
   margin: auto;
 }
 .App__Register__contInpRegister__formRegister button {

@@ -6,17 +6,19 @@
     animation: aparecer 1s forwards;
     width: 30%;
     border-radius: 5px;
+    padding: 50px 0px 0px 0px;
 
     &__contImg {
         width: 100%;
 
         & img {
-            margin: 50px 0 50px 0;
+            margin: 40px 0 40px 0;
             width: 60%;
         }
     }
 
     &__contInp {
+        margin-top: 50px;
 
         &__contBtnUserOrCompany {
             width: 73%;
@@ -165,7 +167,7 @@
     & hr {
         width: 70%;
         margin: auto;
-        margin-bottom: 30px;
+        margin-bottom: 20px;
         color: #ccc;
     }
 

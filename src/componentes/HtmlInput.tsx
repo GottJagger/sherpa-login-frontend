@@ -2,14 +2,15 @@ import React from 'react';
 import '../css/htmlInput.css';
 
 type TipeInpValue = {
-  value: string,
-  type: string
+  value?: string,
+  type: string,
+  defaultValue?:string
 }
 
-function HtmlInput({ value, type }: TipeInpValue) {
+function HtmlInput({ value, type , defaultValue }: TipeInpValue) {
   return (
     <>
-      <input type={type} placeholder={value} />
+      <input type={type} placeholder={value} defaultValue={defaultValue} />
     </>
   );
 }

@@ -1,0 +1,53 @@
+.App__initialPageClient__contOptionsUser__content__rolesAndPermises {
+  animation: aparecer 1s forwards;
+}
+.App__initialPageClient__contOptionsUser__content__rolesAndPermises__title {
+  margin-bottom: 20px;
+  font-size: 25px;
+  font-weight: 100;
+}
+.App__initialPageClient__contOptionsUser__content__rolesAndPermises__contForm {
+  padding-left: 20px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+.App__initialPageClient__contOptionsUser__content__rolesAndPermises__contForm input {
+  width: 80%;
+  outline: none;
+  border-radius: 8px;
+  transition: border 0.5s;
+}
+.App__initialPageClient__contOptionsUser__content__rolesAndPermises__contForm input:focus {
+  border: 1px solid #000;
+}
+.App__initialPageClient__contOptionsUser__content__rolesAndPermises__contForm button {
+  margin-left: 30px;
+  height: 39px;
+  width: 15%;
+  background-color: #333;
+  color: #eee;
+  font-weight: 600;
+  border-radius: 8px;
+  border: none;
+  transition: background 0.5s;
+  cursor: pointer;
+}
+.App__initialPageClient__contOptionsUser__content__rolesAndPermises__contForm button svg {
+  margin-right: 10px;
+}
+.App__initialPageClient__contOptionsUser__content__rolesAndPermises__contForm button:hover {
+  background-color: rgba(51, 51, 51, 0.862745098);
+  border: none;
+}
+
+@keyframes aparecer {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+/*# sourceMappingURL=rolesAndPermises.css.map */

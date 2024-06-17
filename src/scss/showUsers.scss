@@ -1,4 +1,6 @@
 .App__initialPageClient__contOptionsUser__content__showUser {
+    animation: aparecer 1s forwards;
+
     &__title {
         margin-bottom: 20px;
         font-size: 25px;
@@ -6,6 +8,7 @@
     }
 
     &__contForm {
+        padding-left: 20px;
         width: 100%;
         display: flex;
         justify-content: space-between;
@@ -49,10 +52,21 @@
                 margin-right: 10px;
             }
 
-            &:hover{
+            &:hover {
                 background-color: #333333dc;
                 border: none;
             }
         }
+    }
+}
+
+
+@keyframes aparecer {
+    0% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 1;
     }
 }

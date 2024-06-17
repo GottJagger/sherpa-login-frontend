@@ -6,13 +6,17 @@
   animation: aparecer 1s forwards;
   width: 30%;
   border-radius: 5px;
+  padding: 50px 0px 0px 0px;
 }
 .App__containerInpLogin__contImg {
   width: 100%;
 }
 .App__containerInpLogin__contImg img {
-  margin: 50px 0 50px 0;
+  margin: 40px 0 40px 0;
   width: 60%;
+}
+.App__containerInpLogin__contInp {
+  margin-top: 50px;
 }
 .App__containerInpLogin__contInp__contBtnUserOrCompany {
   width: 73%;
@@ -145,7 +149,7 @@
 .App__containerInpLogin hr {
   width: 70%;
   margin: auto;
-  margin-bottom: 30px;
+  margin-bottom: 20px;
   color: #ccc;
 }
 .App__containerInpLogin__divRegister {

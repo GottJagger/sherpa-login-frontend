@@ -1,58 +1,29 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useState } from 'react';
 import '../css/errorDates.css';
 import { useSelector } from 'react-redux';
 
 
 function ErrorDates({ }) {
-  const dataClient = useSelector((state: any) => state.auth);
-  const canActivate = useSelector((state: any) => state.conexionesApi.validateAccess);
+  const errorType = useSelector((state: any) => state.errorLogin.errorType);
+  const [msgError, setMsgError] = useState('');
 
+  useEffect(() => {
+    if (errorType == 'Firebase: Error (auth/invalid-credential).') {
+      setMsgError('El Usuario o la contraseña que ingresaste no coinciden. Encuentra tu cuenta e intentalo de nuevo.');
+    }
+    else if (errorType == 'Error: El NIT no coincide.') {
+      setMsgError('Nit no encontrado, por favor verifique y intentelo de nuevo.');
+    }
+  }, [errorType])
 
   return (
     <>
       {
-        dataClient.name && dataClient.pass ?
-          canActivate ? null : null
-          :
-          null
-      }
-      {
-        dataClient.name && dataClient.pass ?
-          !canActivate ?
-            <div className='App__containerInpLogin__contInp__errorDates'>
-              <span>El Usuario o la contraseña que ingresaste no coinciden.
-                <b> Encuentra tu cuenta e intentalo de nuevo.</b>
-              </span>
-            </div>
-            : null
-          : null
-      }
-      {
-        dataClient.name && !dataClient.pass ?
-          !canActivate ?
-            <div className='App__containerInpLogin__contInp__errorDates'>
-              <span>Por favor Ingresar la <b>Contraseña.</b></span>
-            </div>
-            : null
-          : null
-      }
-      {
-        dataClient.name == '' && dataClient.pass == '' ?
-          !canActivate ?
-            <div className='App__containerInpLogin__contInp__errorDates'>
-              <span>Por favor Ingresar los datos <b>Correspondientes.</b></span>
-            </div>
-            : null
-          : null
-      }
-      {
-        !dataClient.name && dataClient.pass ?
-          !canActivate ?
-            <div className='App__containerInpLogin__contInp__errorDates'>
-              <span>Por favor Ingresar tu <b>Usuario.</b></span>
-            </div>
-            : null
-          : null
+        errorType == '' ?
+          null :
+          <div className='App__containerInpLogin__contInp__errorDates'>
+            <span>{msgError}</span>
+          </div>
       }
     </>
   );

@@ -4,6 +4,8 @@ import { loginCompany } from './userServices';
 import { GetData, ValidateAccess } from "../actions/actionsApi";
 import { loginSuccess } from '../actions/authActions';
 import { ActiveOptions } from '../actions/ActionMenus';
+import { ActiveErrorLogin } from '../actions/ActionErrorLogin';
+import { auth, signOut } from '../firebase';
 
 function InpLoginCompany() {
   const myRef: any = useRef();
@@ -17,10 +19,11 @@ function InpLoginCompany() {
     try {
       await loginCompany(email, password, nit);
       // dispatch(GetData({ email, password, nit }));
-      dispatch(ActiveOptions(false))
+      dispatch(ActiveOptions(false));
+      dispatch(ActiveErrorLogin(''));
     } catch (error: any) {
-      console.log(error.message)
-      alert(`Error iniciando sesión: ${error.message}`);
+      dispatch(ActiveErrorLogin(error.message));
+      // alert(`Error iniciando sesión: ${error.message}`);
     }
   };
 

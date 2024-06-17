@@ -25,13 +25,11 @@ function App() {
 
   useEffect(() => {
     onAuthStateChanged(auth, (user: any) => {
-      onAuthStateChanged(auth, (dateUser: any) => {
-        getDoc(doc(db, "company", dateUser.uid)).then((e: any) => {
-          dispatch(GetData(e.data()));
-        })
-      })
       if (user) {
         dispatch(loginSuccess({ uid: user.uid, email: user.email }));
+        getDoc(doc(db, "company", user.uid)).then((e: any) => {
+          dispatch(GetData(e.data()));
+        })
       } else {
         dispatch(logout());
       }

@@ -16,7 +16,7 @@ function EditUser({ }) {
         </div>
         <div className='App__initialPageClient__contOptionsUser__content__editUser__contForm__contInp'>
           <label htmlFor="email">Correo</label>
-          <input type="text" id='email' defaultValue={user.email} />
+          <input type="text" id='email' defaultValue={user.email} disabled />
         </div>
         <div className='App__initialPageClient__contOptionsUser__content__editUser__contForm__contInp'>
           <label htmlFor="numPhone">Telefono</label>

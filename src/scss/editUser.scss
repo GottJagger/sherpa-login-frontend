@@ -1,5 +1,5 @@
 .App__initialPageClient__contOptionsUser__content__editUser {
-
+    animation: aparecer 1s forwards;
 
     &__title {
         margin-bottom: 20px;
@@ -139,4 +139,14 @@
         }
     }
 
+}
+
+@keyframes aparecer {
+    0% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 1;
+    }
 }

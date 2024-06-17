@@ -1,3 +1,6 @@
+.App__initialPageClient__contOptionsUser__content__editUser {
+  animation: aparecer 1s forwards;
+}
 .App__initialPageClient__contOptionsUser__content__editUser__title {
   margin-bottom: 20px;
   font-size: 25px;
@@ -115,6 +118,15 @@
   font-size: 14px;
   color: #fff;
   cursor: pointer;
+}
+
+@keyframes aparecer {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
 }
 
 /*# sourceMappingURL=editUser.css.map */
